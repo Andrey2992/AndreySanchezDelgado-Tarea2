@@ -1,0 +1,31 @@
+<section class="exchange-panel" id="exchange-rate" aria-labelledby="exchange-title">
+    <div class="exchange-panel__top">
+        <div>
+            <p class="exchange-panel__label">MERCADO CAMBIARIO</p>
+            <h2 id="exchange-title">Valores de referencia</h2>
+        </div>
+    </div>
+
+    <p class="exchange-panel__status" id="exchange-status" role="status" aria-live="polite">Consultando valores…</p>
+
+    <div class="exchange-panel__values" id="exchange-values" hidden>
+        <div class="currency-group">
+            <div class="currency-group__title"><span class="currency-group__code">USD</span><h3>Dólar estadounidense</h3></div>
+            <dl class="currency-group__grid">
+                <div><dt>Compra</dt><dd id="rate-usd-buy">—</dd></div>
+                <div><dt>Venta</dt><dd id="rate-usd-sell">—</dd></div>
+            </dl>
+        </div>
+        <div class="currency-group">
+            <div class="currency-group__title"><span class="currency-group__code">EUR</span><h3>Euro</h3></div>
+            <dl class="currency-group__grid">
+                <div><dt>Colones</dt><dd id="rate-eur-crc">—</dd></div>
+                <div><dt>Dólares</dt><dd id="rate-eur-usd">—</dd></div>
+            </dl>
+        </div>
+    </div>
+
+    <div class="exchange-panel__bottom">
+        <button class="refresh-button" id="exchange-refresh" type="button">Actualizar valores</button>
+    </div>
+</section>

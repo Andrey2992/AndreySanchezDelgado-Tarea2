@@ -1,0 +1,15 @@
+@{
+    ViewData["Title"] = "Tipo de cambio";
+}
+
+<div class="exchange-page">
+    <div class="page-intro">
+        <p class="eyebrow">Indicadores económicos / Costa Rica</p>
+        <h1>Tipo de cambio</h1>
+        <p>Consulta los valores del dólar y del euro publicados por el Ministerio de Hacienda.</p>
+    </div>
+
+    @await Html.PartialAsync("ExchangeRate")
+
+    <p class="source-note">Fuente: <a href="https://api.hacienda.go.cr/docs/" target="_blank" rel="noopener noreferrer">API del Ministerio de Hacienda <span aria-hidden="true">↗</span></a>. Los valores son informativos y pueden variar.</p>
+</div>
